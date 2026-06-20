@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="todoo.css">
+<body>
+
+<main>
+    <nav>
+        <div class="left">Todo with drag drop </div>
+        <div class="right" id="toggle-modal"> <button>add new task</button></div>
+
+    </nav>
+    <section class="board">
+        <div id="todo"class="task-coloumn">
+            <div class="heading">
+                <div class="left">tasks</div>
+                <div class="right">Total tasks</div>
+            </div>
+            <!-- <div  draggable="true" class="task">
+               
+            </div> -->
+
+        </div>
+        <div id="progress" class="task-coloumn ">
+            <div class="heading">
+                <div class="left">progress</div>
+                <div class="right">Total tasks</div>
+            </div>
+
+        </div>
+        <div id="done" class="task-coloumn">
+            <div class="heading">
+                <div class="left">done</div>
+                <div class="right">Total tasks</div>
+            </div>
+
+        </div>
+
+
+
+    </section>
+</main>
+
+<div class="modal ">
+    <div class="bg"></div>
+    <div class="centre">
+        <input id="taskName"type="text" placeholder="enter new task">
+    <textarea id="taskDesc" type="textarea" placeholder="enter task description"></textarea>
+    <button id="aaadd-neew-task"> Add new task</button>
+    </div>
+    
+</div>
+
+<script src="todoo.js"></script>    
+</body>
+</html>
